@@ -1,0 +1,198 @@
+[
+  {
+    "alpha" : [
+      "...>.#",
+      "#.....",
+      "..E.##",
+      ".A...."
+    ],
+    "beta" : [
+      "......",
+      "...#.^",
+      "..#A.E",
+      "#.#..."
+    ],
+    "chapter" : 1,
+    "id" : "C02-01",
+    "name" : "Sidewinder",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 7
+  },
+  {
+    "alpha" : [
+      "#A.#..",
+      "#...#.",
+      ".v...<",
+      ".E#..."
+    ],
+    "beta" : [
+      "...>..",
+      "A.....",
+      ".##.#.",
+      "..#.#E"
+    ],
+    "chapter" : 1,
+    "id" : "C02-02",
+    "name" : "One Way",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 8
+  },
+  {
+    "alpha" : [
+      ".#.^.",
+      ".E.#.",
+      ".....",
+      "#..A#",
+      "#.#.."
+    ],
+    "beta" : [
+      "##...",
+      "#..E.",
+      ".#.#.",
+      "#..A.",
+      "...a."
+    ],
+    "chapter" : 1,
+    "id" : "C02-03",
+    "name" : "Held in Place",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 5
+  },
+  {
+    "alpha" : [
+      "...###",
+      "a..#.#",
+      "...E..",
+      ".##A.."
+    ],
+    "beta" : [
+      "#A.###",
+      "E#....",
+      "....v.",
+      "#..#.<"
+    ],
+    "chapter" : 1,
+    "id" : "C02-04",
+    "name" : "Blind Corner",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 8
+  },
+  {
+    "alpha" : [
+      ".>##..",
+      "......",
+      ".....#",
+      ".E..A#"
+    ],
+    "beta" : [
+      "....##",
+      "..#...",
+      "A^.#E.",
+      "......"
+    ],
+    "chapter" : 1,
+    "id" : "C02-05",
+    "name" : "Crosscurrent",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 9
+  },
+  {
+    "alpha" : [
+      "#.....",
+      ".v#.#E",
+      ".<....",
+      "..#...",
+      "..#A.."
+    ],
+    "beta" : [
+      "..A.>.",
+      "...E#.",
+      "..#...",
+      "...#..",
+      "#.#..."
+    ],
+    "chapter" : 1,
+    "id" : "C02-06",
+    "name" : "Narrow Gauge",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 9
+  },
+  {
+    "alpha" : [
+      "....#",
+      "#.##.",
+      ".#E..",
+      ".^#.A"
+    ],
+    "beta" : [
+      "E##.#",
+      "..a.A",
+      ".#...",
+      "...##"
+    ],
+    "chapter" : 1,
+    "id" : "C02-07",
+    "name" : "Still Point",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 9
+  },
+  {
+    "alpha" : [
+      "E.#...",
+      "#a.#.#",
+      "...A#.",
+      "...#.#"
+    ],
+    "beta" : [
+      "#..#..",
+      ".##..v",
+      "E..<.A",
+      ".###.."
+    ],
+    "chapter" : 1,
+    "id" : "C02-08",
+    "name" : "Detour",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 11
+  },
+  {
+    "alpha" : [
+      ".#..A.",
+      "...##.",
+      "......",
+      "..#...",
+      "...>E."
+    ],
+    "beta" : [
+      "#..E#.",
+      "..^..#",
+      "......",
+      "..A...",
+      ".#...."
+    ],
+    "chapter" : 1,
+    "id" : "C02-09",
+    "name" : "Twin Spires",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 10
+  },
+  {
+    "alpha" : [
+      ".v....",
+      "..E.#.",
+      "....A#",
+      ".###<."
+    ],
+    "beta" : [
+      "A.#.>.",
+      "...#.#",
+      "E....#",
+      "..#..."
+    ],
+    "chapter" : 1,
+    "id" : "C02-10",
+    "name" : "Broken Symmetry",
+    "note" : "Arrow gates accept entry only in the marked direction. Anchors hold a signal for two turns.",
+    "par" : 8
+  }
+]

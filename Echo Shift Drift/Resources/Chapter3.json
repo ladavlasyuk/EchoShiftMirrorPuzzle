@@ -1,0 +1,198 @@
+[
+  {
+    "alpha" : [
+      "..E..#",
+      "......",
+      "As#...",
+      "...##."
+    ],
+    "beta" : [
+      "....E.",
+      "#..#..",
+      "...#..",
+      "#A.d.."
+    ],
+    "chapter" : 2,
+    "id" : "C03-01",
+    "name" : "Closed Circuit",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 9
+  },
+  {
+    "alpha" : [
+      "..#A..",
+      ".b...E",
+      "..####",
+      "......"
+    ],
+    "beta" : [
+      ".#..A.",
+      "E.d..#",
+      ".#.#..",
+      "....#."
+    ],
+    "chapter" : 2,
+    "id" : "C03-02",
+    "name" : "Pressure Line",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 9
+  },
+  {
+    "alpha" : [
+      ".....",
+      "E#.#.",
+      "#..##",
+      "...s.",
+      ".dA.#"
+    ],
+    "beta" : [
+      "A.s#.",
+      "..dE.",
+      "##.##",
+      ".....",
+      "...#."
+    ],
+    "chapter" : 2,
+    "id" : "C03-03",
+    "name" : "Relay",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 10
+  },
+  {
+    "alpha" : [
+      "##..#.",
+      "#E#..#",
+      "....sA",
+      ".#...."
+    ],
+    "beta" : [
+      "...#..",
+      "E.##.#",
+      ".d.#..",
+      ".A#.#."
+    ],
+    "chapter" : 2,
+    "id" : "C03-04",
+    "name" : "Live Wire",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 7
+  },
+  {
+    "alpha" : [
+      "b.....",
+      ".A..##",
+      ".##...",
+      "...E.."
+    ],
+    "beta" : [
+      "......",
+      "...d.E",
+      "...A##",
+      "#...#."
+    ],
+    "chapter" : 2,
+    "id" : "C03-05",
+    "name" : "Counterweight",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 11
+  },
+  {
+    "alpha" : [
+      "s.....",
+      ".A#...",
+      ".d...#",
+      ".E....",
+      "..#.##"
+    ],
+    "beta" : [
+      "......",
+      "#...A.",
+      "s.#...",
+      "..Ed#.",
+      "#...#."
+    ],
+    "chapter" : 2,
+    "id" : "C03-06",
+    "name" : "Feedback",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 8
+  },
+  {
+    "alpha" : [
+      "##s..",
+      "##...",
+      ".#...",
+      ".#A.E"
+    ],
+    "beta" : [
+      "...#.",
+      ".Ed.#",
+      "##.##",
+      "A...."
+    ],
+    "chapter" : 2,
+    "id" : "C03-07",
+    "name" : "Contact Patch",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 11
+  },
+  {
+    "alpha" : [
+      "...b..",
+      "##....",
+      "A...E.",
+      "##.###"
+    ],
+    "beta" : [
+      "...#dA",
+      ".#...#",
+      ".#E#..",
+      "..#.#."
+    ],
+    "chapter" : 2,
+    "id" : "C03-08",
+    "name" : "Held Open",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 11
+  },
+  {
+    "alpha" : [
+      "A.#E.#",
+      "s.....",
+      "d.#...",
+      "......",
+      "....#."
+    ],
+    "beta" : [
+      "E.#...",
+      "#d....",
+      "...s.#",
+      "......",
+      "...#.A"
+    ],
+    "chapter" : 2,
+    "id" : "C03-09",
+    "name" : "Split Circuit",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 13
+  },
+  {
+    "alpha" : [
+      ".#...#",
+      "E.A#..",
+      "s.....",
+      "..#..#"
+    ],
+    "beta" : [
+      "#..#..",
+      "......",
+      "#...A#",
+      "Ed...#"
+    ],
+    "chapter" : 2,
+    "id" : "C03-10",
+    "name" : "Transmission",
+    "note" : "A switch toggles doors in the other field. A plate opens them while occupied.",
+    "par" : 13
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "alpha" : [
+      ".#....",
+      ".#..sE",
+      "...p..",
+      "..A##p"
+    ],
+    "beta" : [
+      "..d...",
+      "a#...#",
+      "...tE.",
+      "A##..."
+    ],
+    "chapter" : 5,
+    "id" : "C06-01",
+    "name" : "Afterimage",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 10
+  },
+  {
+    "alpha" : [
+      ".E.i..",
+      ".#.A.r",
+      "a....#",
+      ".#..##"
+    ],
+    "beta" : [
+      "E...m.",
+      "#mt.#.",
+      "A#...#",
+      ".....#"
+    ],
+    "chapter" : 5,
+    "id" : "C06-02",
+    "name" : "Moving Target",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 11
+  },
+  {
+    "alpha" : [
+      "#..#p",
+      ".p...",
+      "...#A",
+      "E#...",
+      "b#..#"
+    ],
+    "beta" : [
+      "..#.r",
+      "#.#i#",
+      "E#A..",
+      "..#..",
+      ".d..."
+    ],
+    "chapter" : 5,
+    "id" : "C06-03",
+    "name" : "Continuum",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 12
+  },
+  {
+    "alpha" : [
+      "##mm..",
+      "A.s#.E",
+      "...a.#",
+      ".#..##"
+    ],
+    "beta" : [
+      "#.#...",
+      "#.d.A#",
+      ".#r#tE",
+      "..#..."
+    ],
+    "chapter" : 5,
+    "id" : "C06-04",
+    "name" : "Phase Lock",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 11
+  },
+  {
+    "alpha" : [
+      "E.....",
+      ".....i",
+      "s.^.#A",
+      ".#..##"
+    ],
+    "beta" : [
+      "#.#...",
+      "#....d",
+      "..p#tA",
+      "p.E..."
+    ],
+    "chapter" : 5,
+    "id" : "C06-05",
+    "name" : "Spectral Line",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 12
+  },
+  {
+    "alpha" : [
+      ".s.#p.",
+      ".###..",
+      "...A.#",
+      ".E....",
+      "....p."
+    ],
+    "beta" : [
+      ".##d..",
+      "..E..#",
+      "....a.",
+      ".#....",
+      "#At..."
+    ],
+    "chapter" : 5,
+    "id" : "C06-06",
+    "name" : "Parallel Lives",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 12
+  },
+  {
+    "alpha" : [
+      "irE..",
+      "##..a",
+      ".#..A",
+      "#.##."
+    ],
+    "beta" : [
+      ".#m#.",
+      "..mA.",
+      "#E...",
+      "t###."
+    ],
+    "chapter" : 5,
+    "id" : "C06-07",
+    "name" : "Long Exposure",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 11
+  },
+  {
+    "alpha" : [
+      "#A..pE",
+      "#....#",
+      "...###",
+      "b.p..#"
+    ],
+    "beta" : [
+      ".i....",
+      "A.##.d",
+      "#r#.#E",
+      "...#.#"
+    ],
+    "chapter" : 5,
+    "id" : "C06-08",
+    "name" : "Strange Attractor",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 12
+  },
+  {
+    "alpha" : [
+      ".As...",
+      ".m.#.#",
+      "..a.#.",
+      ".m#..E",
+      "......"
+    ],
+    "beta" : [
+      ".r..#.",
+      "....t.",
+      ".#A...",
+      "d..#..",
+      ".#...E"
+    ],
+    "chapter" : 5,
+    "id" : "C06-09",
+    "name" : "Final Approach",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 14
+  },
+  {
+    "alpha" : [
+      "..^i#.",
+      "s...#.",
+      "A#...E",
+      "#.#..."
+    ],
+    "beta" : [
+      "#..#.#",
+      "..E.#A",
+      "...#.p",
+      ".t.d.p"
+    ],
+    "chapter" : 5,
+    "id" : "C06-10",
+    "name" : "Resonance",
+    "note" : "Read both fields before moving. Switches, portals and timed tiles now work together.",
+    "par" : 13
+  }
+]
