@@ -1,0 +1,198 @@
+[
+  {
+    "alpha" : [
+      "....#.",
+      "#..E..",
+      ".A..#.",
+      "...#.."
+    ],
+    "beta" : [
+      ".#....",
+      "..E..#",
+      ".#..A.",
+      "..#..."
+    ],
+    "chapter" : 0,
+    "id" : "C01-01",
+    "name" : "First Light",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 3
+  },
+  {
+    "alpha" : [
+      "......",
+      ".....#",
+      ".#E#..",
+      ".....A"
+    ],
+    "beta" : [
+      "#...#.",
+      "..#.E.",
+      "......",
+      ".A...."
+    ],
+    "chapter" : 0,
+    "id" : "C01-02",
+    "name" : "Twin Steps",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 5
+  },
+  {
+    "alpha" : [
+      "#....",
+      ".....",
+      "..E..",
+      "#...#",
+      ".#A.."
+    ],
+    "beta" : [
+      ".#...",
+      "#...E",
+      ".#.A.",
+      "#....",
+      "....."
+    ],
+    "chapter" : 0,
+    "id" : "C01-03",
+    "name" : "Offset",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 4
+  },
+  {
+    "alpha" : [
+      ".E.#..",
+      "....#.",
+      ".A.#..",
+      "..#..#"
+    ],
+    "beta" : [
+      "##....",
+      "....#.",
+      "A.E#.#",
+      "......"
+    ],
+    "chapter" : 0,
+    "id" : "C01-04",
+    "name" : "Contact",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 8
+  },
+  {
+    "alpha" : [
+      "...A#.",
+      "...E.#",
+      "......",
+      "......"
+    ],
+    "beta" : [
+      ".A....",
+      "..#...",
+      "...E..",
+      ".#...."
+    ],
+    "chapter" : 0,
+    "id" : "C01-05",
+    "name" : "The Divide",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 9
+  },
+  {
+    "alpha" : [
+      "..E.A.",
+      "...#.#",
+      ".#....",
+      "......",
+      "......"
+    ],
+    "beta" : [
+      "......",
+      "....A.",
+      "..#.E.",
+      "..#...",
+      "#....."
+    ],
+    "chapter" : 0,
+    "id" : "C01-06",
+    "name" : "Slipstream",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 5
+  },
+  {
+    "alpha" : [
+      ".A..#",
+      ".....",
+      "..#E.",
+      "#..#."
+    ],
+    "beta" : [
+      "...#.",
+      "E....",
+      "..#..",
+      "..#A#"
+    ],
+    "chapter" : 0,
+    "id" : "C01-07",
+    "name" : "Negative Space",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 10
+  },
+  {
+    "alpha" : [
+      ".##..#",
+      "....E.",
+      "......",
+      ".##A.."
+    ],
+    "beta" : [
+      "..A#..",
+      "....E.",
+      "##....",
+      "..##.."
+    ],
+    "chapter" : 0,
+    "id" : "C01-08",
+    "name" : "Switchback",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 8
+  },
+  {
+    "alpha" : [
+      "..A.#.",
+      "......",
+      "......",
+      "#...E.",
+      "......"
+    ],
+    "beta" : [
+      "..#...",
+      "......",
+      "..A...",
+      ".E....",
+      "#....."
+    ],
+    "chapter" : 0,
+    "id" : "C01-09",
+    "name" : "Far Shore",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 7
+  },
+  {
+    "alpha" : [
+      ".#A...",
+      ".....#",
+      "......",
+      "..#E.."
+    ],
+    "beta" : [
+      ".##...",
+      "....#.",
+      "......",
+      "..A..E"
+    ],
+    "chapter" : 0,
+    "id" : "C01-10",
+    "name" : "Common Ground",
+    "note" : "Left and right are mirrored. Align both signals with the ring exits.",
+    "par" : 8
+  }
+]

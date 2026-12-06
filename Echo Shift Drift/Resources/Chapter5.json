@@ -1,0 +1,198 @@
+[
+  {
+    "alpha" : [
+      "....#A",
+      "#.E..r",
+      "......",
+      "#.#..."
+    ],
+    "beta" : [
+      "..#aE.",
+      ".#..#.",
+      "....#.",
+      ".A...."
+    ],
+    "chapter" : 4,
+    "id" : "C05-01",
+    "name" : "Axis Shift",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 10
+  },
+  {
+    "alpha" : [
+      ".#....",
+      "#.#aAE",
+      "..t...",
+      "#.#..."
+    ],
+    "beta" : [
+      "#r....",
+      ".....#",
+      "..E.#.",
+      "..A.##"
+    ],
+    "chapter" : 4,
+    "id" : "C05-02",
+    "name" : "Heartbeat",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 9
+  },
+  {
+    "alpha" : [
+      "..t.#",
+      "#....",
+      "..#..",
+      "r.#..",
+      "A#.#E"
+    ],
+    "beta" : [
+      ".mE..",
+      ".#A.#",
+      "m....",
+      "..##.",
+      "...##"
+    ],
+    "chapter" : 4,
+    "id" : "C05-03",
+    "name" : "Time Ferry",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 12
+  },
+  {
+    "alpha" : [
+      ".m.#..",
+      "..#.##",
+      ".A#.E.",
+      "..a##m"
+    ],
+    "beta" : [
+      ".#.t.#",
+      "##.r.A",
+      "#.....",
+      ".E.#.#"
+    ],
+    "chapter" : 4,
+    "id" : "C05-04",
+    "name" : "Stillwater",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 9
+  },
+  {
+    "alpha" : [
+      "#....E",
+      "..A#..",
+      "r.....",
+      "....##"
+    ],
+    "beta" : [
+      ".#A.a.",
+      ".....#",
+      "..#...",
+      "..#.E."
+    ],
+    "chapter" : 4,
+    "id" : "C05-05",
+    "name" : "Magnetic North",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 10
+  },
+  {
+    "alpha" : [
+      "#..##t",
+      "...#..",
+      ".A....",
+      "E.a...",
+      "#....."
+    ],
+    "beta" : [
+      "##...#",
+      "..r...",
+      "##....",
+      "E.....",
+      "A....."
+    ],
+    "chapter" : 4,
+    "id" : "C05-06",
+    "name" : "Off Beat",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 11
+  },
+  {
+    "alpha" : [
+      "#.##.",
+      ".#..#",
+      "A#..t",
+      "...Er"
+    ],
+    "beta" : [
+      "....E",
+      ".#.##",
+      "...#m",
+      "#m#.A"
+    ],
+    "chapter" : 4,
+    "id" : "C05-07",
+    "name" : "Return Trip",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 14
+  },
+  {
+    "alpha" : [
+      "m##Aam",
+      "..###.",
+      "...E..",
+      "...#.#"
+    ],
+    "beta" : [
+      ".E##.#",
+      "#.t.rA",
+      ".#.#..",
+      ".....#"
+    ],
+    "chapter" : 4,
+    "id" : "C05-08",
+    "name" : "Cross Phase",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 10
+  },
+  {
+    "alpha" : [
+      ".#..r.",
+      "...E..",
+      "#..#A.",
+      "......",
+      ".....#"
+    ],
+    "beta" : [
+      ".....#",
+      "...A..",
+      ".#....",
+      "E.#a.#",
+      "......"
+    ],
+    "chapter" : 4,
+    "id" : "C05-09",
+    "name" : "Zero Gravity",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 11
+  },
+  {
+    "alpha" : [
+      "t.A.a.",
+      "...##.",
+      "..#.#.",
+      "..#E.."
+    ],
+    "beta" : [
+      "...#.E",
+      "...A.r",
+      "#.#...",
+      ".#.#.."
+    ],
+    "chapter" : 4,
+    "id" : "C05-10",
+    "name" : "Axis Mundi",
+    "note" : "Inverters switch the mirror axis. Platforms shuttle each turn. Pulse traps fire every third turn.",
+    "par" : 12
+  }
+]
